@@ -20,18 +20,18 @@ A working gym application, assembled from existing modules plus one new module, 
 
 | Who | Role |
 | --- | --- |
-| Marco | Has the idea, answers the LLM's questions, provides passwords and keys, and approves |
+| Marco | Has the idea, answers the LLM's questions and approves |
 | Marco's LLM (the AI assistant he already uses) | Looks in the catalog, writes the missing module, assembles the application and checks that it works |
 | Catalog ([`necsora-catalog`](https://github.com/Necsora-community/necsora-catalog)) | The shop window of ready-made modules, each with a clear description of what it offers and needs |
 | Deployer ([`necsora-deployer`](https://github.com/Necsora-community/necsora-deployer)) | Starts the assembled application on Marco's computer |
 
 ## The story
 
-1. **Marco tells his LLM what he wants.** "I want to manage several gyms, with members, courses and bookings, and an email when someone books."
-2. **The LLM looks in the catalog** and reuses what already exists, for example the module for users and login. For each module the catalog says two things: whether Marco can run his own copy, or use one that is already running somewhere, and what it costs. A module's description states its price: free, a flat fee, or a charge per use, with any free allowance and monthly cap. The LLM also tells Marco what is not there yet, such as a ready-made module for emails.
-3. **The LLM builds the missing module**, the one that knows about gyms, courses and bookings. It follows the Necsora [conventions](https://github.com/Necsora-community/necsora-conventions), so the new module fits with the others, and it checks its own work against the rules.
-4. **The LLM assembles the application.** The catalog proposes a compatible set of modules. For each one Marco chooses, with the LLM's help, between running his own copy and using one that is already deployed, weighing the cost shown in its description. The LLM records the choice in a single file that describes the whole application.
-5. **Marco provides what only he can give.** Passwords and keys stay with him: they are never written into the code or shared.
+1. **Marco signs up to the Necsora catalog.** The catalog gives him access to an MCP server, which he connects to his own LLM. From then on, his LLM can search the catalog and use what it finds.
+2. **Marco tells his LLM what he wants.** "I want to manage several gyms, with members, courses and bookings, and an email when someone books."
+3. **The LLM looks in the catalog** and reuses what already exists, for example the module for users and login. For each module the catalog says two things: whether Marco can run his own copy, or use one that is already running somewhere, and what it costs. A module's description states its price: free, a flat fee, or a charge per use, with any free allowance and monthly cap. The LLM also tells Marco what is not there yet, such as a ready-made module for emails.
+4. **The LLM builds the missing module**, the one that knows about gyms, courses and bookings. It follows the Necsora [conventions](https://github.com/Necsora-community/necsora-conventions), so the new module fits with the others, and it checks its own work against the rules.
+5. **The LLM assembles the application.** The catalog proposes a compatible set of modules. For each one Marco chooses, with the LLM's help, between running his own copy and using one that is already deployed, weighing the cost shown in its description. The LLM records the choice in a single file that describes the whole application.
 6. **The application starts on Marco's computer.** The deployer reads the description and launches all the modules together, with the services they need.
 7. **Marco tries it.** Someone signs up, a member is created, a booking is made and the confirmation email goes out, all visible locally.
 8. **Marco asks for changes.** "Add a waiting list when a course is full." The LLM updates the new module, checks it again and restarts the application, and Marco tries the result. This repeats until he is happy with it.
@@ -42,6 +42,5 @@ A working gym application, assembled from existing modules plus one new module, 
 
 - The modules' images must be public, or Marco must sign in to the registry that hosts them.
 - Modules built by the LLM on the spot need no publishing: they start from their own folder.
-- Passwords and keys are never part of the application description.
 
 *Technical details for the curious: the application description is an `application.yaml`, the modules are described by a `component.yaml`, and the deployer produces a `docker-compose.yaml`. See the [catalog](https://github.com/Necsora-community/necsora-catalog), the [conventions](https://github.com/Necsora-community/necsora-conventions) and the [deployer](https://github.com/Necsora-community/necsora-deployer).*
