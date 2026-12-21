@@ -4,6 +4,8 @@ Marco is not a programmer. He owns several gyms and wants software to manage the
 
 ## The problem
 
+"AI slop" is low-quality software produced by AI in bulk, without care: it looks finished and may even run, but it is full of duplicated code, hidden mistakes, weak security and parts that nobody checked. It is cheap to generate and expensive to trust, and it is hardest to spot for someone who is not a developer.
+
 Today, when someone asks an AI to build an application, it usually starts from a blank page. Every time it rewrites the same basic parts, such as user accounts, login and emails, and every time they come out a little different. The result is slow to produce, hard to trust and hard to maintain, and a person who is not a developer has no way to tell whether it is any good.
 
 Reusing existing modules would help, but modules written by different people rarely fit together: nobody has described in a common way what each one offers, what it needs and how it connects to the others.
