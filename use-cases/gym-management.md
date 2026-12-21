@@ -27,7 +27,7 @@ A working gym application, assembled from existing modules plus one new module, 
 
 ## The story
 
-1. **Marco signs up to the Necsora catalog.** The catalog gives him access to an MCP server, which he connects to his own LLM. From then on, his LLM can search the catalog and use what it finds.
+1. **Marco signs up to the Necsora catalog.** The catalog offers ready-to-use software modules. It gives him access to an MCP server, which he connects to his own LLM. From then on, his LLM can search the catalog and use what it finds.
 2. **Marco tells his LLM what he wants.** "I want to manage several gyms, with members, courses and bookings, and an email when someone books."
 3. **The LLM looks in the catalog** and reuses what already exists, for example the module for users and login. For each module the catalog says two things: whether Marco can run his own copy, or use one that is already running somewhere, and what it costs. A module's description states its price: free, a flat fee, or a charge per use, with any free allowance and monthly cap. The LLM also tells Marco what is not there yet, such as a ready-made module for emails.
 4. **The LLM builds the missing module**, the one that knows about gyms, courses and bookings. It follows the Necsora [conventions](https://github.com/Necsora-community/necsora-conventions), so the new module fits with the others, and it checks its own work against the rules.
