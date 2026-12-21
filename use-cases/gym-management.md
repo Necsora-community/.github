@@ -2,6 +2,14 @@
 
 Marco wants an application to manage several gyms: members, courses, bookings and confirmation emails. He writes no code. He talks to **his own Claude**, the AI assistant he already uses, and Claude does the technical work: it finds the ready-made parts in the Necsora catalog, builds the missing one and puts everything together so Marco can try it on his computer.
 
+## The problem
+
+Today, when someone asks an AI to build an application, it usually starts from a blank page. Every time it rewrites the same basic parts, such as user accounts, login and emails, and every time they come out a little different. The result is slow to produce, hard to trust and hard to maintain, and a person who is not a developer has no way to tell whether it is any good.
+
+Reusing existing modules would help, but modules written by different people rarely fit together: nobody has described in a common way what each one offers, what it needs and how it connects to the others.
+
+Necsora solves this. Modules follow shared conventions, the catalog makes them easy to find, and the deployer puts them together. The AI builds only what is genuinely new, and the person who asked for the application can rely on the rest.
+
 ## Goal
 
 A working gym application, assembled from existing modules plus one new module, built by Claude, that holds what is specific to gyms.
