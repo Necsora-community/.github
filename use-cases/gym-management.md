@@ -32,6 +32,8 @@ A working gym application, assembled from existing modules plus one new module, 
 5. **Marco provides what only he can give.** Passwords and keys stay with him: they are never written into the code or shared.
 6. **The application starts on Marco's computer.** The deployer reads the description and launches all the modules together, with the services they need.
 7. **Marco tries it.** Someone signs up, a member is created, a booking is made and the confirmation email goes out, all visible locally.
+8. **Marco asks for changes.** "Add a waiting list when a course is full." Claude updates the new module, checks it again and restarts the application, and Marco tries the result. This repeats until he is happy with it.
+9. **Marco decides what comes next.** The application is his and works on his computer. He can keep improving it with Claude, and the module Claude wrote can be published in the catalog, so the next person who needs gym management starts from it instead of from a blank page. Running the application for real customers, outside his own computer, is the next step Necsora is working towards.
 
 ## Before you start
 
