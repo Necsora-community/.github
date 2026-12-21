@@ -63,6 +63,14 @@ We believe that **heavy use of AI must not lower software quality**. That's why 
 
 ---
 
+## 🏋️ A use case to start from
+
+Marco wants an app to manage several gyms. He describes it to an AI agent, which picks ready-made modules from the Necsora catalog, writes the one missing component and starts everything locally with the deployer.
+
+👉 [Read the use case](https://github.com/Necsora-community/.github/blob/main/use-cases/gym-management.md)
+
+---
+
 ## 🙌 Get involved
 
 You don't need to be a developer. You can:
