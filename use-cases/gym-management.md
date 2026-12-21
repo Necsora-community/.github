@@ -1,6 +1,6 @@
 # Use case: Marco and the gym management application
 
-Marco is not a programmer. He wants a high-quality software product, built with artificial intelligence tools, and he wants to avoid "AI slop".
+Marco is not a programmer. He owns several gyms and wants software to manage them. He wants a high-quality software product, built with artificial intelligence tools, and he wants to avoid "AI slop".
 
 ## The problem
 
