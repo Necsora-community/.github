@@ -1,6 +1,6 @@
 # Use case: Marco and the gym management application
 
-Marco wants an application to manage several gyms: members, courses, bookings and confirmation emails. He writes no code. He talks to **his own Claude**, the AI assistant he already uses, and Claude does the technical work: it finds the ready-made parts in the Necsora catalog, builds the missing one and puts everything together so Marco can try it on his computer.
+Marco is not a programmer. He wants a high-quality software product, built with artificial intelligence tools, and he wants to avoid "AI slop".
 
 ## The problem
 
