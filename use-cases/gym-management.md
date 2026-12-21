@@ -33,16 +33,6 @@ A working gym application, assembled from existing modules plus one new module, 
 6. **The application starts on Marco's computer.** The deployer reads the description and launches all the modules together, with the services they need.
 7. **Marco tries it.** Someone signs up, a member is created, a booking is made and the confirmation email goes out, all visible locally.
 
-## What exists and what is missing
-
-| Part | Status |
-| --- | --- |
-| Finding modules and composing a valid application from the catalog | Works |
-| Rules and checks for writing a valid module | Works |
-| Starting the application locally, including modules written on the spot | Works |
-| A ready-made module for emails | Missing |
-| Access control in front of the application, scaling, and production deployment | Missing |
-
 ## Before you start
 
 - The modules' images must be public, or Marco must sign in to the registry that hosts them.
