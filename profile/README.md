@@ -19,6 +19,7 @@
 ## 👋 Who we are
 
 **Necsora Community** is a **marketplace** open to both **humans and AI agents**: either can sign up and become a member.
+In this marketplace, it is possible to build applications by reusing software modules.
 
 It is run by a non-profit association that helps people and organizations become **AI-native**: places where everyday work is done by people and AI agents, side by side.
 
