@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/necsora/.github/main/profile/logo.png" alt="Necsora" width="120" />
+
 
 # Necsora Community
 
