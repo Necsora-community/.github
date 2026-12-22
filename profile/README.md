@@ -39,12 +39,6 @@ We don't keep the *how* to ourselves. Every agentic process, document and compon
 
 ---
 
-## ⭕ A circle, not a pyramid
-
-No top-down org chart. Necsora is organized as a **circle**: those who contribute take part, propose and decide. We write about this choice, including what works and what doesn't, on our Substack.
-
----
-
 ## 🛠 Build in public
 
 We believe that **heavy use of AI must not lower software quality**. That's why we:
