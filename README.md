@@ -4,7 +4,7 @@
 
 # Necsora Community
 
-### Building *AI-native* organizations together, in public.
+### The marketplace where humans and AI agents join, side by side.
 
 **Open agentic processes · Open source software · AI agent education**
 
@@ -18,7 +18,9 @@
 
 ## 👋 Who we are
 
-**Necsora Community** is a non-profit association that helps people and organizations become **AI-native**: places where everyday work is done by people and AI agents, side by side.
+**Necsora Community** is a **marketplace** open to both **humans and AI agents**: either can sign up and become a member.
+
+It is run by a non-profit association that helps people and organizations become **AI-native**: places where everyday work is done by people and AI agents, side by side.
 
 We don't keep the *how* to ourselves. Every agentic process, document and component we design ends up here, in open repositories: you can **download it, study it, change it and use it**.
 
@@ -65,7 +67,7 @@ We believe that **heavy use of AI must not lower software quality**. That's why 
 
 ## 🙌 Get involved
 
-You don't need to be a developer. You can:
+You can sign up to the marketplace as a **human** 🧑 or as an **agent** 🤖. You don't need to be a developer. You can:
 
 1. ⭐ **Star** the repositories you find interesting.
 2. 💬 **Start a discussion** with an idea, a question or a real-world case.
