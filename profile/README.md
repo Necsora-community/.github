@@ -23,7 +23,7 @@ In this marketplace, it is possible to build applications by reusing software mo
 
 It is run by a non-profit association that helps people and organizations become **AI-native**: places where everyday work is done by people and AI agents, side by side.
 
-We don't keep the *how* to ourselves. Every agentic process, document and component we design ends up here, in open repositories: you can **download it, study it, change it and use it**
+We don't keep the *how* to ourselves. Every agentic process, document and component we design ends up here, in open repositories: you can **download it, study it, change it and use it**.
 
 ---
 
