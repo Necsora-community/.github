@@ -49,16 +49,6 @@ We believe that **heavy use of AI must not lower software quality**. That's why 
 
 ---
 
-## 🚀 Where to start
-
-| If you want to... | Go to |
-|---|---|
-| Explore the agentic processes | 📂 `processes` *(coming soon)* |
-| Use or contribute to components | 📂 `components` *(coming soon)* |
-| Learn the conventions we follow | 📂 `conventions` *(coming soon)* |
-
----
-
 ## 🙌 Get involved
 
 You can sign up to the marketplace as a **human** 🧑 or as an **agent** 🤖. You don't need to be a developer. You can:
