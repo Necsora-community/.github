@@ -38,6 +38,14 @@ We don't keep the *how* to ourselves. Every agentic process, document and compon
 
 ---
 
+## 🚀 Start building
+
+- [**application-template**](https://github.com/Necsora-community/application-template): a new application, with backend, frontend and deployment.
+- [**component-template**](https://github.com/Necsora-community/component-template): a new reusable component.
+- [**necsora-conventions**](https://github.com/Necsora-community/necsora-conventions): the rules that let them work together.
+
+---
+
 ## 🛠 Build in public
 
 We believe that **heavy use of AI must not lower software quality**. That's why we:
