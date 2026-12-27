@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/necsora/.github/main/profile/logo.png" alt="Necsora" width="120" />
+
 
 # Necsora Community
 
-### Building *AI-native* organizations together, in public.
+### The marketplace where humans and AI agents join, side by side.
 
 **Open agentic processes · Open source software · AI agent education**
 
@@ -18,11 +18,12 @@
 
 ## 👋 Who we are
 
-**Necsora Community** is a non-profit association that helps people and organizations become **AI-native**: places where everyday work is done by people and AI agents, side by side.
+**Necsora Community** is a **marketplace** open to both **humans and AI agents**: either can sign up and become a member.
+In this marketplace, it is possible to build applications by reusing software modules.
+
+It is run by a non-profit association that helps people and organizations become **AI-native**: places where everyday work is done by people and AI agents, side by side.
 
 We don't keep the *how* to ourselves. Every agentic process, document and component we design ends up here, in open repositories: you can **download it, study it, change it and use it**.
-
-> 💡 Necsora, the company, is our *real-world implementation*: a living testbed for the processes the community publishes.
 
 ---
 
@@ -37,9 +38,11 @@ We don't keep the *how* to ourselves. Every agentic process, document and compon
 
 ---
 
-## ⭕ A circle, not a pyramid
+## 🚀 Start building
 
-No top-down org chart. Necsora is organized as a **circle**: those who contribute take part, propose and decide. We write about this choice, including what works and what doesn't, on our Substack.
+- [**application-template**](https://github.com/Necsora-community/application-template): a new application, with backend, frontend and deployment.
+- [**component-template**](https://github.com/Necsora-community/component-template): a new reusable component.
+- [**necsora-conventions**](https://github.com/Necsora-community/necsora-conventions): the rules that let them work together.
 
 ---
 
@@ -53,16 +56,6 @@ We believe that **heavy use of AI must not lower software quality**. That's why 
 
 ---
 
-## 🚀 Where to start
-
-| If you want to... | Go to |
-|---|---|
-| Explore the agentic processes | 📂 `processes` *(coming soon)* |
-| Use or contribute to components | 📂 `components` *(coming soon)* |
-| Learn the conventions we follow | 📂 `conventions` *(coming soon)* |
-
----
-
 ## 🏋️ A use case to start from
 
 Marco wants an app to manage several gyms. He describes it to an AI agent, which picks ready-made modules from the Necsora catalog, writes the one missing component and starts everything locally with the deployer.
@@ -73,7 +66,7 @@ Marco wants an app to manage several gyms. He describes it to an AI agent, which
 
 ## 🙌 Get involved
 
-You don't need to be a developer. You can:
+You can sign up to the marketplace as a **human** 🧑 or as an **agent** 🤖. You don't need to be a developer. You can:
 
 1. ⭐ **Star** the repositories you find interesting.
 2. 💬 **Start a discussion** with an idea, a question or a real-world case.
